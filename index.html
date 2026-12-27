@@ -1,709 +1,221 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="day" data-accent="olive">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>عبد الله فضل الله — مكتبة المؤلفات</title>
-<meta name="description" content="مكتبة عبد الله فضل الله: تُقرأ الكتب هنا صفحةً صفحة، ويُحفظ موضع القراءة، وتُدوَّن الملاحظات على الصفحة نفسها.">
-<meta name="theme-color" content="#14110E">
+<title>عبد الله فضل الله — المؤلفات</title>
+<meta name="description" content="مؤلفات عبد الله فضل الله: روايات وكتب وملازم، تُقرأ داخل الموقع.">
+<meta name="theme-color" content="#F7F5EF">
 <meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23C9A45C'/%3E%3Ctext x='32' y='46' font-size='38' text-anchor='middle' font-family='serif' fill='%2314110E'%3Eع%3C/text%3E%3C/svg%3E">
-<style>
-  :root{
-    --ink:#14110E; --surface:#1B1713; --surface-2:#211C17;
-    --text:#EBE2D2; --muted:#A99C86; --faint:#7C7160;
-    --accent:#C9A45C; --line:#2E2721; --shadow:0 18px 50px rgba(0,0,0,.45);
-    --serif:'Amiri','Noto Naskh Arabic','Traditional Arabic',Georgia,serif;
-    --display:'Aref Ruqaa','Amiri',serif;
-    --radius:14px; --maxw:1080px;
-  }
-  [data-theme="paper"]{
-    --ink:#F6EFE2; --surface:#FBF6EC; --surface-2:#F1E8D7;
-    --text:#241F19; --muted:#6E6252; --faint:#8E8271;
-    --accent:#8A6A32; --line:#E1D5C1; --shadow:0 18px 40px rgba(60,45,25,.14);
-  }
-  *{box-sizing:border-box}
-  html,body{margin:0;padding:0}
-  html{-webkit-text-size-adjust:100%}
-  body{
-    background:var(--ink); color:var(--text); font-family:var(--serif);
-    font-size:18px; line-height:1.85; -webkit-font-smoothing:antialiased;
-    transition:background .35s ease,color .35s ease;
-    min-height:100dvh;
-  }
-  a{color:inherit;text-decoration:none}
-  button{font-family:inherit;color:inherit;background:none;border:0;cursor:pointer}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(18px,5vw,40px)}
-  .hairline{height:1px;background:var(--line);border:0;margin:0}
-
-  /* ---------- top bar ---------- */
-  header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--ink) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
-  .wordmark{font-family:var(--display);font-size:19px;line-height:1.15;display:block;padding-top:2px}
-  .wordmark small{display:block;font-family:var(--serif);font-size:11.5px;color:var(--faint);margin-top:7px;line-height:1.3}
-  .top-actions{display:flex;align-items:center;gap:6px}
-  .icon-btn{width:38px;height:38px;display:grid;place-items:center;border-radius:999px;border:1px solid transparent;color:var(--muted)}
-  .icon-btn:hover,.icon-btn:focus-visible{border-color:var(--line);color:var(--text);outline:none}
-  .icon-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-
-  /* ---------- hero ---------- */
-  .hero{padding:clamp(46px,9vw,96px) 0 clamp(26px,4vw,38px);text-align:center}
-  .eyebrow{font-size:13px;color:var(--accent);margin:0 0 18px}
-  .hero h1{font-family:var(--display);font-weight:400;font-size:clamp(34px,7vw,62px);line-height:1.35;margin:0 auto 22px;max-width:16ch;text-align:center}
-  .hero p{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:48ch;margin:0 auto;text-align:center}
-  .ornament{display:flex;align-items:center;gap:14px;color:var(--accent);margin:36px 0 0;font-size:13px}
-  .ornament::before,.ornament::after{content:"";height:1px;background:var(--line);flex:1}
-
-  /* ---------- shelf ---------- */
-  .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:clamp(30px,6vw,56px) 0 22px}
-  .section-head h2{font-family:var(--display);font-weight:400;font-size:clamp(22px,3.4vw,30px);margin:0}
-  .section-head span{font-size:13px;color:var(--faint)}
-  .shelf{display:grid;grid-template-columns:1fr;gap:clamp(20px,3vw,30px)}
-  @media(min-width:700px){.shelf{grid-template-columns:repeat(2,1fr)}}
-  @media(min-width:1000px){.shelf{grid-template-columns:repeat(3,1fr)}}
-  .book{display:flex;flex-direction:column;text-align:right;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);overflow:hidden;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
-  .book:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:var(--shadow)}
-  .book .cover{position:relative;aspect-ratio:1/1.414;background:var(--surface-2);overflow:hidden}
-  .book .cover img{width:100%;height:100%;object-fit:cover;display:block}
-  .book .cover::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12);pointer-events:none}
-  .book .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
-  .book .kicker{font-size:12px;color:var(--accent)}
-  .book h3{font-family:var(--display);font-weight:400;font-size:22px;margin:0;line-height:1.5}
-  .book .desc{font-size:15px;color:var(--muted);margin:0;line-height:1.7}
-  .book .meta{font-size:12.5px;color:var(--faint);margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;gap:10px;align-items:center}
-  .book .open{display:inline-flex;align-items:center;gap:8px;color:var(--text);font-size:15px}
-  .book .open svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6}
-  .placeholder{border:1px dashed var(--line);border-radius:var(--radius);display:grid;place-items:center;min-height:220px;color:var(--faint);font-size:15px;text-align:center;padding:24px;background:transparent}
-
-  /* ---------- how ---------- */
-  .how{margin:clamp(40px,7vw,72px) 0}
-  .how-grid{display:grid;gap:22px;grid-template-columns:1fr;margin-top:22px}
-  @media(min-width:760px){.how-grid{grid-template-columns:repeat(2,1fr);gap:26px 40px}}
-  .how-item h4{margin:0 0 6px;font-size:17px;font-weight:700}
-  .how-item p{margin:0;color:var(--muted);font-size:15.5px}
-
-  footer.site{border-top:1px solid var(--line);margin-top:clamp(40px,7vw,80px);padding:34px 0 46px;color:var(--faint);font-size:13.5px}
-  footer.site p{margin:0 0 10px;max-width:70ch}
-  footer .sig{font-family:var(--display);color:var(--muted);font-size:16px}
-
-  /* ---------- reader ---------- */
-  #reader{position:fixed;inset:0;z-index:50;background:var(--ink);display:flex;flex-direction:column}
-  #reader[hidden]{display:none}
-  .rbar{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid var(--line);flex:0 0 auto;min-height:56px}
-  .rbar .rtitle{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.35}
-  .rbar .rtitle b{font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .rbar .rtitle span{font-size:12px;color:var(--faint)}
-  .counter{font-size:13px;color:var(--muted);padding:0 8px;font-variant-numeric:tabular-nums;white-space:nowrap}
-  .stage{flex:1 1 auto;position:relative;overflow:hidden;display:grid;place-items:center;padding:clamp(8px,2vw,22px);background:radial-gradient(120% 80% at 50% 0%,color-mix(in srgb,var(--surface) 70%,var(--ink)) 0%,var(--ink) 70%)}
-  .pagewrap{position:relative;max-height:100%;max-width:100%;display:block;line-height:0;box-shadow:var(--shadow);border-radius:3px;overflow:hidden;background:#F7F0E3}
-  .pagewrap img{display:block;max-height:calc(100dvh - 172px);max-width:min(100%,860px);width:auto;height:auto;object-fit:contain;
-    user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none;pointer-events:none}
-  @media(max-width:640px){.pagewrap img{max-height:calc(100dvh - 158px);max-width:100%}}
-  .layer{position:absolute;inset:0}
-  .wm{position:absolute;inset:0;pointer-events:none;overflow:hidden;opacity:.045;mix-blend-mode:multiply}
-  .wm span{position:absolute;white-space:nowrap;color:#2A2118;font-family:var(--serif);font-size:13px;transform:rotate(-28deg);transform-origin:center}
-  .hl{position:absolute;inset:0;pointer-events:none;touch-action:pan-y}
-  .hl.armed{pointer-events:auto;touch-action:none;cursor:crosshair}
-  .hl.armed::after{content:"";position:absolute;inset:0;background:color-mix(in srgb,var(--accent) 6%,transparent);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--accent) 35%,transparent);border-radius:2px}
-  .mark{position:absolute;border-radius:2px}
-  .mark.pin{width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:999px;background:#C9A45C;color:#1A1510;font-size:11px;display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.35);font-family:var(--serif);line-height:1;border:1px solid rgba(0,0,0,.25)}
-  .mark.hl{background:rgba(201,164,92,.28);box-shadow:inset 0 0 0 1px rgba(160,120,50,.65)}
-  .mark.hl.note{background:rgba(140,170,140,.30);box-shadow:inset 0 0 0 1px rgba(70,110,70,.6)}
-  .draft{position:absolute;background:rgba(201,164,92,.22);box-shadow:inset 0 0 0 1px rgba(160,120,50,.7);border-radius:2px}
-  .rfoot{flex:0 0 auto;border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
-  .rfoot .row{display:flex;align-items:center;gap:10px}
-  .navbtn{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;font-size:14.5px;color:var(--text);background:var(--surface)}
-  .navbtn[disabled]{opacity:.35;cursor:default}
-  .navbtn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7}
-  .progress{flex:1;height:3px;border-radius:999px;background:var(--line);overflow:hidden;margin:0 4px}
-  .progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s ease}
-  .hint{font-size:11.5px;color:var(--faint);text-align:center;margin:6px 0 0}
-  @media(max-width:640px){.hint{display:none}.navbtn span{display:none}.navbtn{padding:11px 14px}}
-
-  /* drawer */
-  .drawer{position:fixed;z-index:60;left:0;right:0;bottom:0;max-height:78dvh;background:var(--surface);border-top:1px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 -18px 50px rgba(0,0,0,.4);transform:translateY(102%);transition:transform .3s ease;display:flex;flex-direction:column}
-  .drawer.open{transform:translateY(0)}
-  @media(min-width:820px){.drawer{left:auto;right:auto;bottom:auto;top:50%;left:50%;transform:translate(-50%,-46%);width:min(520px,92vw);border-radius:16px;border:1px solid var(--line);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease}
-    .drawer.open{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}}
-  .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line)}
-  .drawer-head h3{margin:0;font-size:16px;font-family:var(--display);font-weight:400}
-  .drawer-body{overflow:auto;padding:12px 16px 18px}
-  .note-item{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:10px;background:var(--surface-2);font-size:14.5px;line-height:1.7;text-align:right;width:100%}
-  .note-item .nmeta{font-size:11.5px;color:var(--faint);display:flex;justify-content:space-between;margin-bottom:4px}
-  .empty{color:var(--faint);font-size:14px;text-align:center;padding:26px 10px}
-  .field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
-  .field label{font-size:12.5px;color:var(--muted)}
-  .field input,.field textarea{font-family:var(--serif);font-size:15.5px;color:var(--text);background:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;resize:vertical}
-  .field textarea{min-height:84px;line-height:1.7}
-  .field input:focus,.field textarea:focus{outline:none;border-color:var(--accent)}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);font-size:14.5px}
-  .btn.primary{background:var(--accent);color:#171208;border-color:var(--accent);font-weight:700}
-  .btn.ghost{background:transparent;color:var(--muted)}
-  .btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
-  .toast{position:fixed;z-index:70;bottom:calc(84px + env(safe-area-inset-bottom));left:50%;transform:translate(-50%,14px);background:var(--surface);border:1px solid var(--line);color:var(--text);padding:9px 16px;border-radius:999px;font-size:13.5px;opacity:0;transition:opacity .25s,transform .25s;pointer-events:none;box-shadow:var(--shadow)}
-  .toast.show{opacity:1;transform:translate(-50%,0)}
-  .scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:55;opacity:0;pointer-events:none;transition:opacity .25s}
-  .scrim.show{opacity:1;pointer-events:auto}
-  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-  @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
 </head>
-<body data-theme="ink">
+<body>
 
-<header class="top">
-  <div class="wrap">
-    <a class="wordmark" href="#/" aria-label="الصفحة الرئيسية">عبد الله فضل الله<small>مكتبة المؤلفات</small></a>
-    <div class="top-actions">
-      <button class="icon-btn" id="themeBtn" aria-label="تبديل الوضع الليلي والنهاري" title="تبديل الوضع">
-        <svg viewBox="0 0 24 24"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+<svg class="sprite" aria-hidden="true"><defs>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.4A8.4 8.4 0 0 1 9.6 4 8.6 8.6 0 1 0 20 14.4z"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3.2a8.8 8.8 0 1 0 0 17.6c1.2 0 1.9-.9 1.9-2 0-.6-.2-1-.5-1.5-.3-.4-.5-.8-.5-1.4 0-1.1.9-2 2-2h1.6c2 0 3.5-1.6 3.5-3.6C20 6.4 16.4 3.2 12 3.2z"/><circle cx="7.6" cy="11" r="1.1"/><circle cx="10.4" cy="7.2" r="1.1"/><circle cx="15" cy="7.4" r="1.1"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 4.5h11.5L20 8v11.5H5z"/><path d="M16 4.5V8h4"/><path d="M8.5 12.5h7M8.5 16h4.5"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3.4l1.3 2.3 2.6-.6.6 2.6 2.3 1.3-1.3 2.3 1.3 2.3-2.3 1.3-.6 2.6-2.6-.6L12 20.6l-1.3-2.3-2.6.6-.6-2.6L5.2 15l1.3-2.3L5.2 10.4l2.3-1.3.6-2.6 2.6.6z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.4 5.4l10 6.6-10 6.6z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5.5v13M15 5.5v13"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5"/></symbol>
+  <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M9.5 5.5L16 12l-6.5 6.5"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M10 5.5L4.5 12 10 18.5"/><path d="M4.5 12H19"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10 4.9 7.4 4.4 4.5 4.7v13.6c2.9-.3 5.5.2 7.5 1.8 2-1.6 4.6-2.1 7.5-1.8V4.7C16.6 4.4 14 4.9 12 6.5z"/><path d="M12 6.5v13.6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 1.8"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 20.5s6-5.2 6-9.4A6 6 0 0 0 6 11.1c0 4.2 6 9.4 6 9.4z"/><circle cx="12" cy="10.8" r="2.2"/></symbol>
+  <symbol id="i-mark" viewBox="0 0 24 24"><path d="M4 17.5l4.2-1 9.6-9.6-3.2-3.2-9.6 9.6z"/><path d="M4 20.5h16"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3.8a8.2 8.2 0 0 0-7 12.5L4 20.4l4.2-1a8.2 8.2 0 1 0 3.8-15.6z"/><path d="M8.6 8.7c.3-.6.6-.6.9-.6h.6c.2 0 .5 0 .7.5l.8 1.7c.1.3 0 .5-.2.7l-.5.6c-.2.2-.3.4-.1.7.5.9 1.4 1.7 2.3 2.2.3.2.5.1.7-.1l.6-.7c.2-.2.4-.2.7-.1l1.6.8c.3.1.5.3.5.6 0 .8-.5 1.6-1.2 1.9-.6.2-1.4.3-2.9-.4-1.9-.8-3.4-2.4-4.1-3.7-.6-1.1-.7-2-.5-2.8z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14.5 8.5h2.2V5.6h-2.4c-2.1 0-3.5 1.4-3.5 3.6v1.6H8.5v3h2.3v6.6h3.1v-6.6h2.3l.4-3h-2.7V9.6c0-.7.3-1.1 1.1-1.1z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4.2 6.6l7.8 6 7.8-6"/></symbol>
+</defs></svg>
+
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="#/" aria-label="المكتبة">
+      <span class="brand-name">عبد الله فضل الله</span>
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-sub">المؤلفات</span>
+    </a>
+    <div class="bar-actions">
+      <button id="paletteBtn" class="icon-btn" aria-label="لون الموقع" aria-expanded="false">
+        <svg class="ic"><use href="#i-palette"/></svg>
       </button>
-      <button class="icon-btn" id="settingsBtn" aria-label="اسم العلامة المائية" title="العلامة المائية">
-        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg>
+      <button id="themeBtn" class="icon-btn" aria-label="الوضع الليلي">
+        <svg class="ic"><use href="#i-sun"/></svg>
       </button>
+    </div>
+  </div>
+  <div class="palette-pop" id="palettePop" hidden>
+    <span class="pop-label">لون الموقع</span>
+    <div class="swatches">
+      <button data-accent="olive" class="sw" aria-label="زيتوني"><i style="--c:#2F5D4C"></i></button>
+      <button data-accent="indigo" class="sw" aria-label="نيلي"><i style="--c:#2F4468"></i></button>
+      <button data-accent="clay" class="sw" aria-label="طيني"><i style="--c:#8F4630"></i></button>
+      <button data-accent="graphite" class="sw" aria-label="رمادي"><i style="--c:#3E464A"></i></button>
     </div>
   </div>
 </header>
 
-<main id="home">
-  <div class="wrap">
-    <section class="hero">
-      <p class="eyebrow">مكتبة</p>
-      <h1>كتبٌ تُقرأ على مهل</h1>
-      <p>هنا تُفتح الكتب صفحةً صفحة داخل الموقع، دون أن يُحمَّل ملفُّ الكتاب. يُحفظ موضعك حيث توقفت، وتُدوَّن ملاحظتك على الصفحة نفسها.</p>
-      <div class="ornament">❁</div>
-    </section>
-
-    <section aria-labelledby="shelf-h">
-      <div class="section-head">
-        <h2 id="shelf-h">الكتب</h2>
-        <span id="shelfCount"></span>
-      </div>
-      <div class="shelf" id="shelf"></div>
-    </section>
-
-    <section class="how">
-      <div class="section-head" style="margin-bottom:0"><h2>كيف تعمل القراءة</h2></div>
-      <div class="how-grid">
-        <div class="how-item"><h4>صفحاتٌ كصور</h4><p>كل صفحة تُعرض صورةً عالية الجودة. لا يوجد ملفُّ كتابٍ على الموقع يمكن تنزيله، ولا زرُّ تحميل.</p></div>
-        <div class="how-item"><h4>موضعك محفوظ</h4><p>يعود بك الموقع إلى الصفحة التي توقفت عندها في كل مرة، على هذا الجهاز.</p></div>
-        <div class="how-item"><h4>ملاحظة وتظليل</h4><p>ضع ملاحظة في موضعٍ من الصفحة، أو ظلِّل مقطعًا منها، وتُحفظ في قائمة ملاحظات الكتاب.</p></div>
-        <div class="how-item"><h4>علامة مائية باسمك</h4><p>تُوضع على كل صفحة علامةٌ خفيفة تحمل اسمك أو رمزك، فتبقى الصفحة منسوبة إلى نسختك.</p></div>
-      </div>
-    </section>
-
-    <footer class="site">
-      <p class="sig">عبد الله فضل الله</p>
-      <p>الصفحات تُعرض صورًا، والنص غير قابل للتحديد أو السحب، وقائمة النقر الأيمن معطَّلة على الصفحة. وليس في مقدور أي موقع أن يمنع لقطة الشاشة أو تسجيل الشاشة من جهاز القارئ؛ فالعلامة المائية هي الأثر الذي يبقى.</p>
-      <p>موضع القراءة والملاحظات محفوظة في متصفحك على هذا الجهاز وحده.</p>
-    </footer>
-  </div>
+<main id="shelfView">
+  <section class="masthead wrap">
+    <div class="mast-top">
+      <h1>المؤلفات</h1>
+      <p class="meta" id="shelfMeta"></p>
+    </div>
+    <nav class="topic-index" id="topicIndex" aria-label="المواضيع"></nav>
+  </section>
+  <div id="shelves" class="wrap"></div>
+  <footer class="site-foot wrap">
+    <span>عبد الله فضل الله</span>
+    <span class="foot-year">٢٠٢٦</span>
+  </footer>
 </main>
 
-<section id="reader" hidden aria-label="قارئ الكتاب">
-  <div class="rbar">
-    <button class="icon-btn" id="backBtn" aria-label="رجوع إلى المكتبة">
-      <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
-    </button>
-    <div class="rtitle"><b id="rTitle">—</b><span id="rSub">—</span></div>
-    <span class="counter" id="rCount">—</span>
-    <button class="icon-btn" id="modePin" aria-label="إضافة ملاحظة في موضع" title="ملاحظة">
-      <svg viewBox="0 0 24 24"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
-    </button>
-    <button class="icon-btn" id="modeHl" aria-label="تظليل مقطع" title="تظليل">
-      <svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 16l8.5-8.5a2 2 0 0 1 3 3L10 19l-4 1z"/></svg>
-    </button>
-    <button class="icon-btn" id="notesBtn" aria-label="الملاحظات" title="الملاحظات">
-      <svg viewBox="0 0 24 24"><path d="M5 4h14v16l-7-4-7 4z"/></svg>
-    </button>
-  </div>
+<section class="reader" id="readerView" hidden>
+  <header class="rbar">
+    <button id="backBtn" class="icon-btn" aria-label="رجوع إلى المكتبة"><svg class="ic"><use href="#i-back"/></svg></button>
+    <div class="rbook">
+      <h2 id="rTitle"></h2>
+      <span id="rKind"></span>
+    </div>
+    <div class="ractions">
+      <button id="notesBtn" class="icon-btn" aria-label="الملاحظات">
+        <svg class="ic"><use href="#i-note"/></svg><span class="badge" id="notesCount" hidden></span>
+      </button>
+      <button id="settingsBtn" class="icon-btn" aria-label="الإعدادات"><svg class="ic"><use href="#i-gear"/></svg></button>
+      <button id="buyBtn" class="btn-buy">اطلب الكتاب</button>
+    </div>
+  </header>
 
   <div class="stage" id="stage">
-    <div class="pagewrap" id="pagewrap">
-      <img id="pageimg" alt="صفحة من الكتاب" draggable="false">
-      <div class="wm" id="wm" aria-hidden="true"></div>
-      <div class="layer" id="marks"></div>
-      <div class="hl" id="hlayer"></div>
-    </div>
+    <div class="panes" id="panes"></div>
   </div>
 
-  <div class="rfoot">
-    <div class="row">
-      <button class="navbtn" id="prevBtn" aria-label="الصفحة السابقة"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg><span>السابق</span></button>
-      <div class="progress" aria-hidden="true"><i id="prog"></i></div>
-      <button class="navbtn" id="nextBtn" aria-label="الصفحة التالية"><span>التالي</span><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <footer class="rfoot">
+    <div class="foot-side foot-start">
+      <button id="nextBtn" class="nav-btn" aria-label="الصفحة التالية"><svg class="ic"><use href="#i-arrow-l"/></svg></button>
+      <button id="prevBtn" class="nav-btn" aria-label="الصفحة السابقة"><svg class="ic"><use href="#i-arrow-r"/></svg></button>
+      <span class="counter"><b id="rPage">١</b><span class="slash">/</span><span id="rTotal">١</span></span>
     </div>
-    <p class="hint">اسحب أفقيًا لتقليب الصفحة · مسافة أو أسهم لوحة المفاتيح</p>
-  </div>
+    <div class="track" id="track"><span id="rProg"></span></div>
+    <div class="foot-side foot-end">
+      <button id="autoBtn" class="icon-btn" aria-label="تقليب تلقائي"><svg class="ic"><use href="#i-play"/></svg></button>
+      <span class="rtime" id="rTime"><svg class="ic"><use href="#i-clock"/></svg><b>٠</b> د</span>
+      <div class="zoom">
+        <button id="zoomOut" class="zbtn" aria-label="تصغير">−</button>
+        <span id="zoomVal">١٠٠٪</span>
+        <button id="zoomIn" class="zbtn" aria-label="تكبير">+</button>
+      </div>
+    </div>
+  </footer>
 </section>
 
-<div class="scrim" id="scrim"></div>
+<div class="scrim" id="scrim" hidden></div>
 
-<aside class="drawer" id="notesDrawer" aria-label="الملاحظات">
-  <div class="drawer-head">
-    <h3 id="drawerTitle">الملاحظات</h3>
-    <button class="icon-btn" id="closeDrawer" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  </div>
-  <div class="drawer-body" id="drawerBody"></div>
-</aside>
-
-<aside class="drawer" id="editorDrawer" aria-label="ملاحظة">
-  <div class="drawer-head">
-    <h3 id="editorTitle">ملاحظة</h3>
-    <button class="icon-btn" id="closeEditor" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  </div>
-  <div class="drawer-body">
-    <div class="field"><label for="noteText">الملاحظة</label><textarea id="noteText" placeholder="اكتب ملاحظتك على هذا الموضع…"></textarea></div>
-    <div class="btn-row">
-      <button class="btn primary" id="saveNote">حفظ</button>
-      <button class="btn ghost" id="deleteNote">حذف</button>
-      <button class="btn ghost" id="cancelNote">إلغاء</button>
+<aside class="sheet" id="settingsSheet" hidden aria-labelledby="setTitle">
+  <header class="sheet-head">
+    <h3 id="setTitle">القراءة</h3>
+    <button class="icon-btn sheet-close" aria-label="إغلاق"><svg class="ic"><use href="#i-close"/></svg></button>
+  </header>
+  <div class="sheet-body">
+    <div class="field">
+      <span class="field-label">الوضع</span>
+      <div class="seg" data-key="theme">
+        <button data-val="day">نهاري</button><button data-val="night">ليلي</button>
+      </div>
     </div>
-    <p class="hint" style="text-align:right;margin-top:14px">تُحفظ الملاحظات في متصفحك على هذا الجهاز.</p>
+    <div class="field">
+      <span class="field-label">لون الموقع</span>
+      <div class="seg" data-key="accent">
+        <button data-val="olive">زيتوني</button><button data-val="indigo">نيلي</button>
+        <button data-val="clay">طيني</button><button data-val="graphite">رمادي</button>
+      </div>
+    </div>
+    <div class="field">
+      <span class="field-label">الصفحات</span>
+      <div class="seg" data-key="layout">
+        <button data-val="single">صفحة واحدة</button><button data-val="spread">صفحتان</button>
+      </div>
+    </div>
+    <div class="field">
+      <span class="field-label">الاتجاه</span>
+      <div class="seg" data-key="orient">
+        <button data-val="portrait">طولي</button><button data-val="landscape">عرضي</button>
+      </div>
+    </div>
+    <div class="field">
+      <span class="field-label">التقليب التلقائي</span>
+      <div class="seg" data-key="speed">
+        <button data-val="slow">بطيء</button><button data-val="normal">متوسط</button><button data-val="fast">سريع</button>
+      </div>
+    </div>
+    <div class="field">
+      <span class="field-label">التكبير</span>
+      <div class="seg" data-key="zoom">
+        <button data-val="75">٧٥٪</button><button data-val="100">١٠٠٪</button><button data-val="125">١٢٥٪</button><button data-val="150">١٥٠٪</button>
+      </div>
+    </div>
+    <div class="field">
+      <span class="field-label">اسمك على العلامة المائية</span>
+      <div class="name-row">
+        <input id="wmName" type="text" maxlength="40" placeholder="اسمك (اختياري)">
+        <button id="wmSave" class="btn-quiet">حفظ</button>
+      </div>
+      <p class="hint" id="wmHint"></p>
+    </div>
+    <div class="field">
+      <span class="field-label">وقت القراءة</span>
+      <p class="hint" id="timeHint"></p>
+    </div>
   </div>
 </aside>
 
-<aside class="drawer" id="settingsDrawer" aria-label="الإعدادات">
-  <div class="drawer-head">
-    <h3>اسمك على العلامة المائية</h3>
-    <button class="icon-btn" id="closeSettings" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<aside class="sheet" id="notesSheet" hidden aria-labelledby="notesTitle">
+  <header class="sheet-head">
+    <h3 id="notesTitle">الملاحظات</h3>
+    <button class="icon-btn sheet-close" aria-label="إغلاق"><svg class="ic"><use href="#i-close"/></svg></button>
+  </header>
+  <div class="sheet-body">
+    <div class="note-tools">
+      <button id="pinTool" class="tool-btn"><svg class="ic"><use href="#i-pin"/></svg>ملاحظة على موضع</button>
+      <button id="hlTool" class="tool-btn"><svg class="ic"><use href="#i-mark"/></svg>تظليل مقطع</button>
+    </div>
+    <div id="notesBody"></div>
   </div>
-  <div class="drawer-body">
-    <div class="field"><label for="readerName">الاسم أو الكنية</label><input id="readerName" placeholder="مثال: عبد الله" maxlength="40"></div>
-    <div class="btn-row"><button class="btn primary" id="saveName">حفظ</button><button class="btn ghost" id="exportNotes">نسخ الملاحظات</button></div>
-    <p class="hint" style="text-align:right;margin-top:14px" id="readerIdLine"></p>
+</aside>
+
+<aside class="sheet" id="noteSheet" hidden aria-labelledby="noteTitle">
+  <header class="sheet-head">
+    <h3 id="noteTitle">ملاحظة</h3>
+    <button class="icon-btn sheet-close" aria-label="إغلاق"><svg class="ic"><use href="#i-close"/></svg></button>
+  </header>
+  <div class="sheet-body">
+    <textarea id="noteText" rows="4" placeholder="اكتب ملاحظتك هنا…"></textarea>
+    <div class="note-actions">
+      <button id="noteSave" class="btn-solid">حفظ</button>
+      <button id="noteDelete" class="btn-quiet">حذف</button>
+    </div>
   </div>
+</aside>
+
+<aside class="sheet" id="buySheet" hidden aria-labelledby="buyTitle">
+  <header class="sheet-head">
+    <h3 id="buyTitle">اطلب الكتاب</h3>
+    <button class="icon-btn sheet-close" aria-label="إغلاق"><svg class="ic"><use href="#i-close"/></svg></button>
+  </header>
+  <div class="sheet-body" id="buyBody"></div>
 </aside>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script>
-(function(){
-  "use strict";
-
-  /* ---------- data ---------- */
-  var BOOKS = [
-    {
-      id: "demo",
-      title: "صفحاتٌ تجريبية",
-      subtitle: "نموذجٌ لعرض تجربة القراءة",
-      kicker: "كتاب تجريبي",
-      desc: "نصٌّ عامٌّ وُضع لتجربة الشكل: صفحةٌ عنوان، وخمس صفحات نص، لتقليب الصفحات وحفظ الموضع والملاحظات.",
-      pages: 6,
-      src: function(n){ return "book-demo-" + (n<10 ? "0"+n : n) + ".jpg"; }
-    }
-  ];
-
-  /* ---------- storage ---------- */
-  var K = {
-    reader: "bfb.reader.v1",
-    theme: "bfb.theme.v1",
-    page: function(b){ return "bfb.page." + b; },
-    notes: function(b){ return "bfb.notes." + b; }
-  };
-  function get(k, d){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
-  function set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-
-  var reader = get(K.reader, null);
-  if(!reader || !reader.id){
-    var id = "";
-    var abc = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-    try{
-      var buf = new Uint8Array(6); crypto.getRandomValues(buf);
-      for(var i=0;i<buf.length;i++) id += abc[buf[i] % abc.length];
-    }catch(e){ for(var j=0;j<6;j++) id += abc[Math.floor(Math.random()*abc.length)]; }
-    reader = { id: id, name: "" };
-    set(K.reader, reader);
-  }
-  function wmLabel(){ return (reader.name ? reader.name + " · " : "") + reader.id; }
-
-  /* ---------- theme ---------- */
-  var theme = get(K.theme, "ink");
-  document.body.setAttribute("data-theme", theme);
-  document.querySelector('meta[name=theme-color]').setAttribute("content", theme === "paper" ? "#F6EFE2" : "#14110E");
-  document.getElementById("themeBtn").addEventListener("click", function(){
-    theme = (theme === "ink") ? "paper" : "ink";
-    document.body.setAttribute("data-theme", theme);
-    document.querySelector('meta[name=theme-color]').setAttribute("content", theme === "paper" ? "#F6EFE2" : "#14110E");
-    set(K.theme, theme);
-  });
-
-  /* ---------- helpers ---------- */
-  var AR = ["٠","١","٢","٣","٤","٥","٦","٧","٨","٩"];
-  function ar(n){ return String(n).replace(/\d/g, function(d){ return AR[+d]; }); }
-  function $(s){ return document.querySelector(s); }
-  var toastTimer = null;
-  function toast(msg){
-    var t = $("#toast"); t.textContent = msg; t.classList.add("show");
-    clearTimeout(toastTimer); toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 2600);
-  }
-
-  /* ---------- shelf ---------- */
-  var shelf = $("#shelf");
-  BOOKS.forEach(function(b){
-    var saved = get(K.page(b.id), 1);
-    var card = document.createElement("article");
-    card.className = "book";
-    card.innerHTML =
-      '<div class="cover"><img src="' + b.src(1) + '" alt="غلاف ' + b.title + '" loading="lazy" draggable="false"></div>' +
-      '<div class="body">' +
-        '<span class="kicker">' + b.kicker + '</span>' +
-        '<h3>' + b.title + '</h3>' +
-        '<p class="desc">' + b.desc + '</p>' +
-        '<div class="meta"><span>' + ar(b.pages) + ' صفحات</span>' +
-          '<button class="open" type="button">افتح الكتاب <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button></div>' +
-        (saved > 1 ? '<div class="meta" style="padding-top:4px"><span>توقفت عند الصفحة ' + ar(saved) + '</span></div>' : '') +
-      '</div>';
-    card.querySelector(".cover").addEventListener("click", function(){ openBook(b); });
-    card.querySelector(".open").addEventListener("click", function(){ openBook(b); });
-    shelf.appendChild(card);
-  });
-  var ph = document.createElement("div");
-  ph.className = "placeholder";
-  ph.textContent = "تُضاف الكتب تباعًا";
-  shelf.appendChild(ph);
-  $("#shelfCount").textContent = ar(BOOKS.length) + " كتاب";
-
-  /* ---------- reader state ---------- */
-  var cur = { book: null, page: 1, mode: "read", draft: null, editingId: null };
-  var readerEl = $("#reader"), img = $("#pageimg"), wm = $("#wm"), marks = $("#marks"),
-      hlayer = $("#hlayer"), prevBtn = $("#prevBtn"), nextBtn = $("#nextBtn"),
-      prog = $("#prog"), rCount = $("#rCount"), rTitle = $("#rTitle"), rSub = $("#rSub");
-
-  function notes(b){ return get(K.notes(b), []); }
-  function saveNotes(b, arr){ set(K.notes(b), arr); }
-
-  function openBook(b){
-    cur.book = b;
-    var saved = get(K.page(b.id), 1);
-    cur.page = Math.min(Math.max(1, saved), b.pages);
-    rTitle.textContent = b.title;
-    rSub.textContent = b.subtitle;
-    readerEl.hidden = false;
-    document.body.style.overflow = "hidden";
-    renderPage(saved > 1 ? "عدنا بك إلى الصفحة " + ar(cur.page) : "");
-    history.replaceState(null, "", "#/" + b.id);
-  }
-  function closeBook(){
-    readerEl.hidden = true;
-    document.body.style.overflow = "";
-    cur.book = null; setMode("read");
-    history.replaceState(null, "", "#/");
-    refreshShelfResume();
-  }
-  function refreshShelfResume(){
-    var cards = shelf.querySelectorAll(".book");
-    BOOKS.forEach(function(b, i){
-      var saved = get(K.page(b.id), 1);
-      var card = cards[i]; if(!card) return;
-      var metas = card.querySelectorAll(".meta");
-      if(metas.length > 1) metas[1].remove();
-      if(saved > 1){
-        var d = document.createElement("div");
-        d.className = "meta"; d.style.paddingTop = "4px";
-        d.innerHTML = "<span>توقفت عند الصفحة " + ar(saved) + "</span>";
-        card.querySelector(".body").appendChild(d);
-      }
-    });
-  }
-
-  function renderPage(message){
-    var b = cur.book; if(!b) return;
-    var n = cur.page;
-    img.src = b.src(n);
-    img.alt = "صفحة " + ar(n) + " من " + b.title;
-    rCount.textContent = ar(n) + " / " + ar(b.pages);
-    prog.style.width = (n / b.pages * 100) + "%";
-    prevBtn.disabled = (n <= 1);
-    nextBtn.disabled = (n >= b.pages);
-    set(K.page(b.id), n);
-    buildWatermark();
-    drawMarks();
-    preload(n + 1);
-    if(message) toast(message);
-    if(location.hash !== "#/" + b.id + "/" + n) history.replaceState(null, "", "#/" + b.id + "/" + n);
-  }
-  function preload(n){
-    var b = cur.book; if(!b || n < 1 || n > b.pages) return;
-    var im = new Image(); im.src = b.src(n);
-  }
-  function go(n){
-    if(!cur.book) return;
-    var t = Math.min(Math.max(1, n), cur.book.pages);
-    if(t === cur.page) return;
-    cur.page = t;
-    setMode("read");
-    renderPage();
-  }
-  prevBtn.addEventListener("click", function(){ go(cur.page - 1); });
-  nextBtn.addEventListener("click", function(){ go(cur.page + 1); });
-
-  /* keyboard */
-  document.addEventListener("keydown", function(e){
-    if(readerEl.hidden) return;
-    if(e.key === "Escape"){ if(anyDrawerOpen()) closeAllDrawers(); else closeBook(); return; }
-    if(e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
-    if(e.key === "ArrowLeft" || e.key === " " || e.key === "PageDown"){ e.preventDefault(); go(cur.page + 1); }
-    if(e.key === "ArrowRight" || e.key === "PageUp"){ e.preventDefault(); go(cur.page - 1); }
-  });
-
-  /* swipe */
-  var tX = 0, tY = 0, tracking = false;
-  $("#stage").addEventListener("touchstart", function(e){
-    if(e.touches.length !== 1) return;
-    tX = e.touches[0].clientX; tY = e.touches[0].clientY; tracking = (cur.mode === "read");
-  }, {passive:true});
-  $("#stage").addEventListener("touchend", function(e){
-    if(!tracking) return; tracking = false;
-    var dx = e.changedTouches[0].clientX - tX;
-    var dy = e.changedTouches[0].clientY - tY;
-    if(Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.6) go(dx < 0 ? cur.page + 1 : cur.page - 1);
-  }, {passive:true});
-
-  /* ---------- watermark ---------- */
-  function buildWatermark(){
-    wm.innerHTML = "";
-    var label = wmLabel();
-    var rows = 8, cols = 4, html = "";
-    for(var r=0;r<rows;r++){
-      for(var c=0;c<cols;c++){
-        var top = (r * 12.5) + (c % 2 ? 5 : 0);
-        var left = (c * 27) - 8;
-        html += '<span style="top:' + top + '%;left:' + left + '%">' + escapeHtml(label) + '</span>';
-      }
-    }
-    wm.innerHTML = html;
-  }
-  function escapeHtml(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
-
-  /* ---------- marks (notes & highlights) ---------- */
-  function drawMarks(){
-    marks.innerHTML = "";
-    if(!cur.book) return;
-    var list = notes(cur.book.id).filter(function(n){ return n.page === cur.page; });
-    list.forEach(function(n, i){
-      var el = document.createElement("div");
-      if(n.type === "pin"){
-        el.className = "mark pin";
-        el.style.top = n.y + "%"; el.style.left = n.x + "%";
-        el.textContent = ar(n.seq || (i+1));
-      } else {
-        el.className = "mark hl" + (n.text ? " note" : "");
-        el.style.top = n.y + "%"; el.style.left = n.x + "%";
-        el.style.width = n.w + "%"; el.style.height = n.h + "%";
-      }
-      el.title = n.text || "تظليل";
-      el.addEventListener("click", function(ev){ ev.stopPropagation(); openEditor(n); });
-      marks.appendChild(el);
-    });
-    /* pointer events only on the marks themselves, the image stays inert */
-    marks.style.pointerEvents = "none";
-    Array.prototype.forEach.call(marks.children, function(c){ c.style.pointerEvents = "auto"; c.style.cursor = "pointer"; });
-  }
-
-  /* ---------- modes ---------- */
-  function setMode(m){
-    cur.mode = m;
-    hlayer.classList.toggle("armed", m === "pin" || m === "hl");
-    $("#modePin").style.color = (m === "pin") ? "var(--accent)" : "";
-    $("#modeHl").style.color = (m === "hl") ? "var(--accent)" : "";
-    if(m !== "read") toast(m === "pin" ? "اضغط على موضع في الصفحة لوضع الملاحظة" : "اسحب على الصفحة لتظليل مقطع");
-  }
-  $("#modePin").addEventListener("click", function(){ setMode(cur.mode === "pin" ? "read" : "pin"); });
-  $("#modeHl").addEventListener("click", function(){ setMode(cur.mode === "hl" ? "read" : "hl"); });
-
-  function pct(ev){
-    var r = hlayer.getBoundingClientRect();
-    var x = ((ev.clientX - r.left) / r.width) * 100;
-    var y = ((ev.clientY - r.top) / r.height) * 100;
-    return { x: Math.min(100, Math.max(0, x)), y: Math.min(100, Math.max(0, y)) };
-  }
-
-  var drag = null;
-  hlayer.addEventListener("pointerdown", function(ev){
-    if(cur.mode === "read") return;
-    ev.preventDefault();
-    var p = pct(ev);
-    if(cur.mode === "pin"){
-      setMode("read");
-      openEditor({ type: "pin", page: cur.page, x: p.x, y: p.y, text: "", id: null });
-      return;
-    }
-    drag = { x0: p.x, y0: p.y, el: document.createElement("div") };
-    drag.el.className = "draft";
-    drag.el.style.left = p.x + "%"; drag.el.style.top = p.y + "%";
-    marks.appendChild(drag.el);
-    try{ hlayer.setPointerCapture(ev.pointerId); }catch(e){}
-  });
-  hlayer.addEventListener("pointermove", function(ev){
-    if(!drag) return;
-    var p = pct(ev);
-    var x = Math.min(drag.x0, p.x), y = Math.min(drag.y0, p.y);
-    var w = Math.abs(p.x - drag.x0), h = Math.abs(p.y - drag.y0);
-    drag.el.style.left = x + "%"; drag.el.style.top = y + "%";
-    drag.el.style.width = w + "%"; drag.el.style.height = h + "%";
-    drag.last = { x: x, y: y, w: w, h: h };
-  });
-  hlayer.addEventListener("pointerup", function(ev){
-    if(!drag) return;
-    var d = drag; drag = null;
-    if(d.el && d.el.parentNode) d.el.parentNode.removeChild(d.el);
-    setMode("read");
-    var box = d.last;
-    if(!box || box.w < 1.5 || box.h < 0.8){ toast("التظليل صغير جدًا، جرّب مرة أخرى"); return; }
-    openEditor({ type: "hl", page: cur.page, x: box.x, y: box.y, w: box.w, h: box.h, text: "", id: null });
-  });
-
-  /* ---------- note editor ---------- */
-  var editor = $("#editorDrawer"), noteText = $("#noteText"), editing = null;
-  function openEditor(n){
-    editing = n;
-    $("#editorTitle").textContent = (n.type === "pin") ? "ملاحظة على موضع" : "تظليل";
-    noteText.value = n.text || "";
-    $("#deleteNote").style.display = n.id ? "" : "none";
-    openDrawer(editor);
-    setTimeout(function(){ noteText.focus(); }, 220);
-  }
-  $("#saveNote").addEventListener("click", function(){
-    if(!editing || !cur.book) return;
-    var arr = notes(cur.book.id);
-    var text = noteText.value.trim();
-    if(editing.id){
-      arr.forEach(function(x){ if(x.id === editing.id){ x.text = text; } });
-    } else {
-      var seq = 1 + arr.filter(function(x){ return x.type === "pin"; }).length;
-      arr.push({
-        id: "n" + Date.now().toString(36) + Math.random().toString(36).slice(2,5),
-        type: editing.type, page: editing.page,
-        x: editing.x, y: editing.y, w: editing.w, h: editing.h,
-        text: text, seq: seq, at: Date.now()
-      });
-    }
-    saveNotes(cur.book.id, arr);
-    closeAllDrawers(); drawMarks();
-    toast(text ? "حُفظت الملاحظة" : "حُفظ الموضع");
-  });
-  $("#deleteNote").addEventListener("click", function(){
-    if(!editing || !editing.id || !cur.book) return;
-    var arr = notes(cur.book.id).filter(function(x){ return x.id !== editing.id; });
-    saveNotes(cur.book.id, arr);
-    closeAllDrawers(); drawMarks(); toast("حُذفت الملاحظة");
-  });
-  $("#cancelNote").addEventListener("click", function(){ closeAllDrawers(); });
-
-  /* ---------- notes drawer ---------- */
-  var notesDrawer = $("#notesDrawer"), drawerBody = $("#drawerBody");
-  function renderNotesDrawer(){
-    if(!cur.book) return;
-    var arr = notes(cur.book.id).slice().sort(function(a,b){ return a.page - b.page || (a.at||0) - (b.at||0); });
-    $("#drawerTitle").textContent = "الملاحظات (" + ar(arr.length) + ")";
-    if(!arr.length){
-      drawerBody.innerHTML = '<div class="empty">لا ملاحظات بعد.<br>استخدم زرّي «ملاحظة» أو «تظليل» في الشريط العلوي.</div>';
-      return;
-    }
-    drawerBody.innerHTML = "";
-    arr.forEach(function(n){
-      var b = document.createElement("button");
-      b.type = "button"; b.className = "note-item";
-      b.innerHTML = '<div class="nmeta"><span>صفحة ' + ar(n.page) + ' · ' + (n.type === "pin" ? "ملاحظة" : "تظليل") + '</span>' +
-                    '<span>' + new Date(n.at || Date.now()).toLocaleDateString("ar-EG") + '</span></div>' +
-                    '<div>' + (n.text ? escapeHtml(n.text) : '<span style="color:var(--faint)">بلا نص</span>') + '</div>';
-      b.addEventListener("click", function(){
-        closeAllDrawers();
-        if(n.page !== cur.page){ cur.page = n.page; renderPage(); }
-        setTimeout(function(){ openEditor(n); }, 200);
-      });
-      drawerBody.appendChild(b);
-    });
-  }
-  $("#notesBtn").addEventListener("click", function(){ renderNotesDrawer(); openDrawer(notesDrawer); });
-
-  /* ---------- settings drawer ---------- */
-  var settingsDrawer = $("#settingsDrawer");
-  $("#rTitle").addEventListener("dblclick", function(){ openSettings(); });
-  function openSettings(){
-    $("#readerName").value = reader.name || "";
-    $("#readerIdLine").textContent = "رمزك على الصفحات: " + reader.id;
-    openDrawer(settingsDrawer);
-  }
-  $("#saveName").addEventListener("click", function(){
-    reader.name = $("#readerName").value.trim().slice(0, 40);
-    set(K.reader, reader);
-    buildWatermark();
-    closeAllDrawers();
-    toast(reader.name ? "حُفظ الاسم على العلامة المائية" : "أُزيل الاسم");
-  });
-  $("#exportNotes").addEventListener("click", function(){
-    if(!cur.book) return;
-    var arr = notes(cur.book.id).slice().sort(function(a,b){ return a.page - b.page; });
-    var lines = [cur.book.title, ""];
-    arr.forEach(function(n){ lines.push("صفحة " + n.page + " — " + (n.type === "pin" ? "ملاحظة" : "تظليل") + (n.text ? ": " + n.text : "")); });
-    var txt = lines.join("\n");
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(txt).then(function(){ toast("نُسخت الملاحظات"); }, function(){ toast("لم يتم النسخ"); });
-    } else { toast("النسخ غير متاح في هذا المتصفح"); }
-  });
-
-  /* ---------- drawers plumbing ---------- */
-  var scrim = $("#scrim"), openStack = [];
-  function openDrawer(d){
-    d.classList.add("open"); scrim.classList.add("show");
-    if(openStack.indexOf(d) === -1) openStack.push(d);
-  }
-  function closeAllDrawers(){
-    [notesDrawer, editorDrawer, settingsDrawer].forEach(function(d){ d.classList.remove("open"); });
-    scrim.classList.remove("show"); openStack = [];
-  }
-  function anyDrawerOpen(){ return openStack.length > 0; }
-  scrim.addEventListener("click", closeAllDrawers);
-  $("#closeDrawer").addEventListener("click", closeAllDrawers);
-  $("#closeEditor").addEventListener("click", closeAllDrawers);
-  $("#closeSettings").addEventListener("click", closeAllDrawers);
-  $("#backBtn").addEventListener("click", closeBook);
-
-  /* settings reachable from the shelf too */
-  document.getElementById("settingsBtn").addEventListener("click", function(){
-    if(readerEl.hidden) toast("تُضبط العلامة المائية داخل الكتاب");
-    openSettings();
-  });
-  document.querySelector(".wordmark").addEventListener("click", function(e){
-    if(!readerEl.hidden){ e.preventDefault(); closeBook(); }
-  });
-
-  /* a small gear: long-press on the wordmark opens the watermark name */
-  var lp = null;
-  document.querySelector(".wordmark").addEventListener("touchstart", function(){
-    lp = setTimeout(function(){ openSettings(); }, 650);
-  }, {passive:true});
-  ["touchend","touchmove","touchcancel"].forEach(function(ev){
-    document.querySelector(".wordmark").addEventListener(ev, function(){ clearTimeout(lp); }, {passive:true});
-  });
-
-  /* ---------- protect the page image ---------- */
-  ["contextmenu","dragstart"].forEach(function(ev){
-    document.addEventListener(ev, function(e){
-      if(!readerEl.hidden && (e.target === img || $("#pagewrap").contains(e.target))){ e.preventDefault(); }
-    });
-  });
-  document.addEventListener("selectstart", function(e){
-    if(!readerEl.hidden && $("#pagewrap").contains(e.target)) e.preventDefault();
-  });
-
-  /* ---------- deep link ---------- */
-  function fromHash(){
-    var m = /^#\/([a-z0-9_-]+)(?:\/(\d+))?/i.exec(location.hash || "");
-    if(!m) return false;
-    var b = BOOKS.filter(function(x){ return x.id === m[1]; })[0];
-    if(!b) return false;
-    openBook(b);
-    if(m[2]) { cur.page = Math.min(Math.max(1, parseInt(m[2], 10)), b.pages); renderPage(); }
-    return true;
-  }
-  if(!fromHash() && location.hash && location.hash !== "#/") history.replaceState(null, "", "#/");
-  window.addEventListener("hashchange", function(){ if(!fromHash() && !readerEl.hidden) closeBook(); });
-})();
-</script>
+<script src="data.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
